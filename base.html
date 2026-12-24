@@ -1,0 +1,7 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AE TOP UP</title><link rel="stylesheet" href="{{url_for('static',filename='style.css')}}"></head><body>
+<header class="top"><a class="brand" href="/">AE <b>TOP UP</b></a><nav>
+<a href="#wallet">Wallet</a><a href="#packages">Packages</a><a href="#uid-checker">UID Checker</a><a href="/my-orders">My Orders</a>{% if user and user.email == config.get('ADMIN_EMAIL') %}<a href="/admin">Admin</a>{% endif %}
+</nav><div class="account">{% if user %}<span>{{user.name}}</span><a class="btn small" href="/logout">Logout</a>{% else %}<a class="btn small" href="/login">Google Login</a>{% endif %}</div></header>
+<main>{% with messages=get_flashed_messages(with_categories=true) %}{% for category,message in messages %}<div class="notice {{category}}">{{message}}</div>{% endfor %}{% endwith %}{% block body %}{% endblock %}</main>
+<footer>AE TOP UP · Secure Game Top-up Dashboard</footer></body></html>

@@ -1,0 +1,12 @@
+ডেপ্লয়ের আগে যাচাই তালিকা
+1. Render-এ PostgreSQL database এবং web service তৈরি/সংযুক্ত করুন।
+2. SECRET_KEY, ADMIN_EMAIL, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET সেট করুন।
+3. Google OAuth-এ https://YOUR-RENDER-SERVICE.onrender.com/auth/callback Redirect URI যোগ করুন।
+4. bKash/Nagad নম্বর সঠিক কি না যাচাই করুন।
+5. Test account দিয়ে login, deposit pending, admin approve, wallet credit এবং order flow পরীক্ষা করুন।
+6. বাস্তব লেনদেনের আগে official merchant/provider integration ও অনুমোদন সম্পন্ন করুন।
+
+সীমাবদ্ধতা:
+- UID checker API placeholder; আসল player name দেখায় না।
+- Deposit manual review-তে থাকে; TrxID জমা দিলেই টাকা যোগ হয় না।
+- Top-up fulfillment manual admin status update; স্বয়ংক্রিয় delivery নেই।
